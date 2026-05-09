@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="16.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\Samdevelopment\CMakeFiles\2805154356262c5dca594ccdc602335b\copy_python_files.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\Samdevelopment\10\10\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="D:\Samdevelopment\CMakeFiles\copy_python_files" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{D81067EB-C2B9-3507-A7A8-DB989E0513E7}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,84 @@
+{
+  "mesh_info": {}, 
+  "part_count": 1, 
+  "boundary_conditions": {}, 
+  "materials": {
+    "AL": {
+      "type": "material", 
+      "name": "AL", 
+      "properties": {
+        "elastic": {
+          "E": 71000.0, 
+          "type": "unknown", 
+          "nu": 0.35
+        }, 
+        "density": 2.7e-09
+      }
+    }, 
+    "ST": {
+      "type": "material", 
+      "name": "ST", 
+      "properties": {
+        "elastic": {
+          "E": 210000.0, 
+          "type": "unknown", 
+          "nu": 0.3
+        }, 
+        "density": 7.8e-09
+      }
+    }
+  }, 
+  "steps": {
+    "Step-2": {
+      "procedureType": "RESPONSE_SPECTRUM", 
+      "name": "Step-2", 
+      "nlgeom": "OFF", 
+      "type": "SAMObject", 
+      "sum": "CQC", 
+      "components": [
+        {
+          "scale": 1.0, 
+          "respSpectrum": "Amp-1", 
+          "timeDuration": 0.0, 
+          "y": 0.0, 
+          "x": 0.0, 
+          "z": 1.0
+        }
+      ], 
+      "comp": "SINGLE_DIRECTION", 
+      "suppressed": false, 
+      "directDamping": [
+        {
+          "start": 1, 
+          "end": 10, 
+          "fraction": 0.0001
+        }
+      ], 
+      "previous": "Step-1"
+    }, 
+    "Step-1": {
+      "procedureType": "FREQUENCY", 
+      "minEigen": 1e-06, 
+      "name": "Step-1", 
+      "nlgeom": "ON", 
+      "type": "SAMObject", 
+      "eigensolver": "LANCZOS", 
+      "normalization": "DISPLACEMENT", 
+      "shift": 1.7976931348623157e+308, 
+      "numEigen": 10, 
+      "suppressed": false, 
+      "maxEigen": 100.0, 
+      "previous": "Initial"
+    }, 
+    "Initial": {
+      "procedureType": "NONE", 
+      "name": "Initial", 
+      "nlgeom": "ON", 
+      "type": "SAMObject", 
+      "suppressed": false, 
+      "previous": ""
+    }
+  }, 
+  "loads": {}, 
+  "model_name": "Job-1"
+}

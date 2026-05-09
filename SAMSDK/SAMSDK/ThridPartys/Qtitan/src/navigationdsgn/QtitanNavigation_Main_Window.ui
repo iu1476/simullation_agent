@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>NavigationMainWindow</class>
+ <widget class="NavigationMainWindow" name="mainWindow">
+  <property name="windowTitle">
+   <string>NavigationMainWindow</string>
+  </property>
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <widget class="NavigationBar" name="navigationBar"/>
+  <widget class="QWidget" name="centralWidget"/>
+ </widget>
+ <customwidgets>
+  <customwidget>
+   <class>NavigationMainWindow</class>
+   <extends>QWidget</extends>
+   <header>DevMachines/QtitanNavigationDesignUI</header>
+  </customwidget>
+  <customwidget>
+   <class>NavigationBar</class>
+   <extends>QWidget</extends>
+   <header>DevMachines/QtitanNavigationDesignUI</header>
+  </customwidget>
+ </customwidgets>
+ <resources/>
+ <connections/>
+</ui>

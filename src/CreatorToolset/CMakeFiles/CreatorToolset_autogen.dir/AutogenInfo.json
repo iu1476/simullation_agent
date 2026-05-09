@@ -1,0 +1,201 @@
+{
+	"AUTOGEN_COMMAND_LINE_LENGTH_MAX" : 32000,
+	"BUILD_DIR" : "D:/Samdevelopment/src/CreatorToolset/CreatorToolset_autogen",
+	"CMAKE_BINARY_DIR" : "D:/Samdevelopment",
+	"CMAKE_CURRENT_BINARY_DIR" : "D:/Samdevelopment/src/CreatorToolset",
+	"CMAKE_CURRENT_SOURCE_DIR" : "D:/Samdevelopment/10/10/src/CreatorToolset",
+	"CMAKE_EXECUTABLE" : "D:/cmake/bin/cmake.exe",
+	"CMAKE_LIST_FILES" : [ "D:/Samdevelopment/10/10/src/CreatorToolset/CMakeLists.txt" ],
+	"CMAKE_SOURCE_DIR" : "D:/Samdevelopment/10/10",
+	"CROSS_CONFIG" : false,
+	"DEP_FILE" : "",
+	"DEP_FILE_RULE_NAME" : "",
+	"HEADERS" : 
+	[
+		[
+			"D:/Samdevelopment/10/10/src/CreatorToolset/CreatorForm.h",
+			"Mu",
+			"EWIEGA46WW/moc_CreatorForm.cpp",
+			null
+		],
+		[
+			"D:/Samdevelopment/10/10/src/CreatorToolset/CreatorToolsetGui.h",
+			"Mu",
+			"EWIEGA46WW/moc_CreatorToolsetGui.cpp",
+			null
+		],
+		[
+			"D:/Samdevelopment/10/10/src/CreatorToolset/CreatorToolsetPlugin.h",
+			"Mu",
+			"EWIEGA46WW/moc_CreatorToolsetPlugin.cpp",
+			null
+		]
+	],
+	"HEADER_EXTENSIONS" : [ "h", "hh", "h++", "hm", "hpp", "hxx", "in", "txx" ],
+	"INCLUDE_DIR" : "D:/Samdevelopment/src/CreatorToolset/CreatorToolset_autogen/include",
+	"INCLUDE_DIR_Debug" : "D:/Samdevelopment/src/CreatorToolset/CreatorToolset_autogen/include_Debug",
+	"INCLUDE_DIR_MinSizeRel" : "D:/Samdevelopment/src/CreatorToolset/CreatorToolset_autogen/include_MinSizeRel",
+	"INCLUDE_DIR_RelWithDebInfo" : "D:/Samdevelopment/src/CreatorToolset/CreatorToolset_autogen/include_RelWithDebInfo",
+	"INCLUDE_DIR_Release" : "D:/Samdevelopment/src/CreatorToolset/CreatorToolset_autogen/include_Release",
+	"MOC_COMPILATION_FILE" : "D:/Samdevelopment/src/CreatorToolset/CreatorToolset_autogen/mocs_compilation.cpp",
+	"MOC_COMPILATION_FILE_Debug" : "D:/Samdevelopment/src/CreatorToolset/CreatorToolset_autogen/mocs_compilation_Debug.cpp",
+	"MOC_COMPILATION_FILE_MinSizeRel" : "D:/Samdevelopment/src/CreatorToolset/CreatorToolset_autogen/mocs_compilation_MinSizeRel.cpp",
+	"MOC_COMPILATION_FILE_RelWithDebInfo" : "D:/Samdevelopment/src/CreatorToolset/CreatorToolset_autogen/mocs_compilation_RelWithDebInfo.cpp",
+	"MOC_COMPILATION_FILE_Release" : "D:/Samdevelopment/src/CreatorToolset/CreatorToolset_autogen/mocs_compilation_Release.cpp",
+	"MOC_DEFINITIONS" : [],
+	"MOC_DEFINITIONS_Debug" : 
+	[
+		"CreatorToolset_EXPORTS",
+		"NEW_GUI_FRAME",
+		"NEW_RENDER_FRAME",
+		"QT_NO_DEBUG",
+		"UNICODE",
+		"WIN32",
+		"_CRT_NON_CONFORMING_SWPRINTFS",
+		"_CRT_SECURE_NO_WARNINGS",
+		"_UNICODE"
+	],
+	"MOC_DEFINITIONS_MinSizeRel" : 
+	[
+		"CreatorToolset_EXPORTS",
+		"NEW_GUI_FRAME",
+		"NEW_RENDER_FRAME",
+		"QT_NO_DEBUG",
+		"UNICODE",
+		"WIN32",
+		"_CRT_NON_CONFORMING_SWPRINTFS",
+		"_CRT_SECURE_NO_WARNINGS",
+		"_UNICODE"
+	],
+	"MOC_DEFINITIONS_RelWithDebInfo" : 
+	[
+		"CreatorToolset_EXPORTS",
+		"NEW_GUI_FRAME",
+		"NEW_RENDER_FRAME",
+		"QT_NO_DEBUG",
+		"UNICODE",
+		"WIN32",
+		"_CRT_NON_CONFORMING_SWPRINTFS",
+		"_CRT_SECURE_NO_WARNINGS",
+		"_UNICODE"
+	],
+	"MOC_DEFINITIONS_Release" : 
+	[
+		"CreatorToolset_EXPORTS",
+		"NEW_GUI_FRAME",
+		"NEW_RENDER_FRAME",
+		"QT_NO_DEBUG",
+		"UNICODE",
+		"WIN32",
+		"_CRT_NON_CONFORMING_SWPRINTFS",
+		"_CRT_SECURE_NO_WARNINGS",
+		"_UNICODE"
+	],
+	"MOC_DEPEND_FILTERS" : 
+	[
+		[
+			"Q_PLUGIN_METADATA",
+			"[\n][ \t]*Q_PLUGIN_METADATA[ \t]*\\([^\\)]*FILE[ \t]*\"([^\"]+)\""
+		]
+	],
+	"MOC_INCLUDES" : [],
+	"MOC_INCLUDES_Debug" : 
+	[
+		"D:/Samdevelopment/src/CreatorToolset",
+		"D:/Samdevelopment/10/10/src/CreatorToolset",
+		"D:/Samdevelopment/SAMSDK/SAMSDK/ThridPartys/Qt-5.12.6-VC14-64/include",
+		"D:/Samdevelopment/SAMSDK/SAMSDK/ThridPartys/Qt-5.12.6-VC14-64/include/QtCore",
+		"D:/Samdevelopment/SAMSDK/SAMSDK/ThridPartys/Qt-5.12.6-VC14-64/include/QtGui",
+		"D:/Samdevelopment/SAMSDK/SAMSDK/ThridPartys/Qt-5.12.6-VC14-64/include/QtWidgets",
+		"D:/Program Files/SAM/Python27/include",
+		"D:/Samdevelopment/SAMSDK/SAMSDK/ThridPartys/OrientCommon/include",
+		"D:/Samdevelopment/SAMSDK/SAMSDK/include",
+		"D:/Samdevelopment/SAMSDK/SAMSDK/include/guiProject",
+		"D:/Samdevelopment/SAMSDK/SAMSDK/ThridPartys/Qtitan/include"
+	],
+	"MOC_INCLUDES_MinSizeRel" : 
+	[
+		"D:/Samdevelopment/src/CreatorToolset",
+		"D:/Samdevelopment/10/10/src/CreatorToolset",
+		"D:/Samdevelopment/SAMSDK/SAMSDK/ThridPartys/Qt-5.12.6-VC14-64/include",
+		"D:/Samdevelopment/SAMSDK/SAMSDK/ThridPartys/Qt-5.12.6-VC14-64/include/QtCore",
+		"D:/Samdevelopment/SAMSDK/SAMSDK/ThridPartys/Qt-5.12.6-VC14-64/include/QtGui",
+		"D:/Samdevelopment/SAMSDK/SAMSDK/ThridPartys/Qt-5.12.6-VC14-64/include/QtWidgets",
+		"D:/Program Files/SAM/Python27/include",
+		"D:/Samdevelopment/SAMSDK/SAMSDK/ThridPartys/OrientCommon/include",
+		"D:/Samdevelopment/SAMSDK/SAMSDK/include",
+		"D:/Samdevelopment/SAMSDK/SAMSDK/include/guiProject",
+		"D:/Samdevelopment/SAMSDK/SAMSDK/ThridPartys/Qtitan/include"
+	],
+	"MOC_INCLUDES_RelWithDebInfo" : 
+	[
+		"D:/Samdevelopment/src/CreatorToolset",
+		"D:/Samdevelopment/10/10/src/CreatorToolset",
+		"D:/Samdevelopment/SAMSDK/SAMSDK/ThridPartys/Qt-5.12.6-VC14-64/include",
+		"D:/Samdevelopment/SAMSDK/SAMSDK/ThridPartys/Qt-5.12.6-VC14-64/include/QtCore",
+		"D:/Samdevelopment/SAMSDK/SAMSDK/ThridPartys/Qt-5.12.6-VC14-64/include/QtGui",
+		"D:/Samdevelopment/SAMSDK/SAMSDK/ThridPartys/Qt-5.12.6-VC14-64/include/QtWidgets",
+		"D:/Program Files/SAM/Python27/include",
+		"D:/Samdevelopment/SAMSDK/SAMSDK/ThridPartys/OrientCommon/include",
+		"D:/Samdevelopment/SAMSDK/SAMSDK/include",
+		"D:/Samdevelopment/SAMSDK/SAMSDK/include/guiProject",
+		"D:/Samdevelopment/SAMSDK/SAMSDK/ThridPartys/Qtitan/include"
+	],
+	"MOC_INCLUDES_Release" : 
+	[
+		"D:/Samdevelopment/src/CreatorToolset",
+		"D:/Samdevelopment/10/10/src/CreatorToolset",
+		"D:/Samdevelopment/SAMSDK/SAMSDK/ThridPartys/Qt-5.12.6-VC14-64/include",
+		"D:/Samdevelopment/SAMSDK/SAMSDK/ThridPartys/Qt-5.12.6-VC14-64/include/QtCore",
+		"D:/Samdevelopment/SAMSDK/SAMSDK/ThridPartys/Qt-5.12.6-VC14-64/include/QtGui",
+		"D:/Samdevelopment/SAMSDK/SAMSDK/ThridPartys/Qt-5.12.6-VC14-64/include/QtWidgets",
+		"D:/Program Files/SAM/Python27/include",
+		"D:/Samdevelopment/SAMSDK/SAMSDK/ThridPartys/OrientCommon/include",
+		"D:/Samdevelopment/SAMSDK/SAMSDK/include",
+		"D:/Samdevelopment/SAMSDK/SAMSDK/include/guiProject",
+		"D:/Samdevelopment/SAMSDK/SAMSDK/ThridPartys/Qtitan/include"
+	],
+	"MOC_MACRO_NAMES" : [ "Q_OBJECT", "Q_GADGET", "Q_NAMESPACE", "Q_NAMESPACE_EXPORT" ],
+	"MOC_OPTIONS" : [],
+	"MOC_PATH_PREFIX" : false,
+	"MOC_PREDEFS_CMD" : [],
+	"MOC_PREDEFS_FILE" : "",
+	"MOC_RELAXED_MODE" : false,
+	"MOC_SKIP" : [],
+	"MULTI_CONFIG" : true,
+	"PARALLEL" : 14,
+	"PARSE_CACHE_FILE" : "D:/Samdevelopment/src/CreatorToolset/CMakeFiles/CreatorToolset_autogen.dir/ParseCache.txt",
+	"PARSE_CACHE_FILE_Debug" : "D:/Samdevelopment/src/CreatorToolset/CMakeFiles/CreatorToolset_autogen.dir/ParseCache_Debug.txt",
+	"PARSE_CACHE_FILE_MinSizeRel" : "D:/Samdevelopment/src/CreatorToolset/CMakeFiles/CreatorToolset_autogen.dir/ParseCache_MinSizeRel.txt",
+	"PARSE_CACHE_FILE_RelWithDebInfo" : "D:/Samdevelopment/src/CreatorToolset/CMakeFiles/CreatorToolset_autogen.dir/ParseCache_RelWithDebInfo.txt",
+	"PARSE_CACHE_FILE_Release" : "D:/Samdevelopment/src/CreatorToolset/CMakeFiles/CreatorToolset_autogen.dir/ParseCache_Release.txt",
+	"QT_MOC_EXECUTABLE" : "D:/Samdevelopment/SAMSDK/SAMSDK/ThridPartys/Qt-5.12.6-VC14-64/bin/moc.exe",
+	"QT_UIC_EXECUTABLE" : "",
+	"QT_VERSION_MAJOR" : 5,
+	"QT_VERSION_MINOR" : 12,
+	"SETTINGS_FILE" : "D:/Samdevelopment/src/CreatorToolset/CMakeFiles/CreatorToolset_autogen.dir/AutogenUsed.txt",
+	"SETTINGS_FILE_Debug" : "D:/Samdevelopment/src/CreatorToolset/CMakeFiles/CreatorToolset_autogen.dir/AutogenUsed_Debug.txt",
+	"SETTINGS_FILE_MinSizeRel" : "D:/Samdevelopment/src/CreatorToolset/CMakeFiles/CreatorToolset_autogen.dir/AutogenUsed_MinSizeRel.txt",
+	"SETTINGS_FILE_RelWithDebInfo" : "D:/Samdevelopment/src/CreatorToolset/CMakeFiles/CreatorToolset_autogen.dir/AutogenUsed_RelWithDebInfo.txt",
+	"SETTINGS_FILE_Release" : "D:/Samdevelopment/src/CreatorToolset/CMakeFiles/CreatorToolset_autogen.dir/AutogenUsed_Release.txt",
+	"SOURCES" : 
+	[
+		[
+			"D:/Samdevelopment/10/10/src/CreatorToolset/CreatorForm.cpp",
+			"Mu",
+			null
+		],
+		[
+			"D:/Samdevelopment/10/10/src/CreatorToolset/CreatorToolsetGui.cpp",
+			"Mu",
+			null
+		],
+		[
+			"D:/Samdevelopment/10/10/src/CreatorToolset/CreatorToolsetPlugin.cpp",
+			"Mu",
+			null
+		]
+	],
+	"USE_BETTER_GRAPH" : false,
+	"VERBOSITY" : 0
+}

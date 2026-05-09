@@ -1,0 +1,21 @@
+#ifndef hdfReadListDouble_h
+#define hdfReadListDouble_h
+
+///////////////////////////////////////////////////////////////////////////////
+//
+//
+// Description:
+//   
+// Modification history:
+//
+////////////////////////////////////////////////////////////////////////// */
+
+// Begin local includes
+
+#include <hdfReadListPrim.h>
+
+// End local includes
+
+typedef hdfReadListPrim<double> hdfReadListDouble;
+
+#endif

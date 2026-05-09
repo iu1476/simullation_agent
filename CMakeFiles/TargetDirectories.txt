@@ -1,0 +1,4 @@
+D:/Samdevelopment/CMakeFiles/copy_python_files.dir
+D:/Samdevelopment/CMakeFiles/ALL_BUILD.dir
+D:/Samdevelopment/CMakeFiles/ZERO_CHECK.dir
+D:/Samdevelopment/src/CreatorToolset/CMakeFiles/CreatorToolset.dir

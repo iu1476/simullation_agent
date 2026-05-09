@@ -1,0 +1,21 @@
+#ifndef hdfReadListInt_h
+#define hdfReadListInt_h
+
+///////////////////////////////////////////////////////////////////////////////
+//
+//
+// Description:
+//   
+// Modification history:
+//
+////////////////////////////////////////////////////////////////////////// */
+
+// Begin local includes
+
+#include <hdfReadListPrim.h>
+
+// End local includes
+
+typedef hdfReadListPrim<int> hdfReadListInt;
+
+#endif

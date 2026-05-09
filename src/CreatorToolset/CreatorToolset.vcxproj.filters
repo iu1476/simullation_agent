@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="16.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="D:\Samdevelopment\src\CreatorToolset\CreatorToolset_autogen\mocs_compilation_Debug.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Samdevelopment\10\10\src\CreatorToolset\CreatorForm.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Samdevelopment\10\10\src\CreatorToolset\CreatorToolsetGui.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Samdevelopment\10\10\src\CreatorToolset\CreatorToolsetPlugin.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Samdevelopment\src\CreatorToolset\CreatorToolset_autogen\mocs_compilation_Release.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Samdevelopment\src\CreatorToolset\CreatorToolset_autogen\mocs_compilation_MinSizeRel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Samdevelopment\src\CreatorToolset\CreatorToolset_autogen\mocs_compilation_RelWithDebInfo.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="D:\Samdevelopment\10\10\src\CreatorToolset\CreatorForm.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Samdevelopment\10\10\src\CreatorToolset\CreatorToolsetGui.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Samdevelopment\10\10\src\CreatorToolset\CreatorToolsetPlugin.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\Samdevelopment\10\10\src\CreatorToolset\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{FDA23BC1-5491-3219-AD89-8C0FBB7CAF1B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{0E74AF58-D2A4-3858-A431-44D83F29EE57}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,29 @@
+#ifndef kseKPartAttributeShortcut_h
+#define kseKPartAttributeShortcut_h
+
+// Begin local includes
+#include <basShortcut.h>
+#include <ptoCCompositePlyCont.h>
+
+// Forward declarations
+class ptoCPartAttributeList;
+class ptoCPartAttribute;
+class ptoCCompositeLayupContainer;
+class ptoCCompositeLayup;
+class ptoCCompositePly;
+class ptoCMaterialOrientation;
+class kseCGeometryShellSection;
+
+basSHORTCUT_DECL(ptoCPartAttribute, kseKPartAttributeShortcut);
+basSHORTCUT_DECL(kseCGeometryShellSection, kseKGeometryShellSectionShortcut);
+basSHORTCUT_DECL(ptoCPartAttributeList, kseKPartAttributeListShortcut);
+basSEQUENCE_SHORTCUT_DECL(ptoCPartAttributeList, ptoCPartAttribute, kseKPartAttributeInPartAttributeListShortcut);
+basSHORTCUT_DECL(ptoCMaterialOrientation, kseKMaterialOrientationShortcut);
+basSHORTCUT_DECL(ptoCCompositeLayup, kseKCompositeLayupShortcut);
+basSHORTCUT_DECL(ptoCCompositeLayupContainer, kseKCompositeLayupContainerShortcut);
+basDICTIONARY_SHORTCUT_DECL(ptoCCompositeLayupContainer, ptoCCompositeLayup, kseKCompositeLayupInCompositeLayupContainerShortcut);
+basSHORTCUT_DECL(ptoCCompositePlyContainer, kseKCompositePlyContainerShortcut);
+basSHORTCUT_DECL(ptoCCompositePly, kseKCompositePlyShortcut);
+basSEQUENCE_SHORTCUT_DECL(ptoCCompositePlyContainer, ptoCCompositePly, kseKCompositePlyInCompositePlyContainerShortcut);
+
+#endif

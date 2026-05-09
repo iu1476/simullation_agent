@@ -1,0 +1,4 @@
+D:/Samdevelopment/10/10/build/src/CreatorToolset/CreatorToolset.dir/Release/mocs_compilation_Release.obj
+D:/Samdevelopment/10/10/build/src/CreatorToolset/CreatorToolset.dir/Release/CreatorForm.obj
+D:/Samdevelopment/10/10/build/src/CreatorToolset/CreatorToolset.dir/Release/CreatorToolsetGui.obj
+D:/Samdevelopment/10/10/build/src/CreatorToolset/CreatorToolset.dir/Release/CreatorToolsetPlugin.obj

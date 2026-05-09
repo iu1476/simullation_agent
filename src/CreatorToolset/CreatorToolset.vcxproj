@@ -1,0 +1,566 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="16.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{0EEFE083-539B-364B-8499-73ADE15D3552}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.19041.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>CreatorToolset</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v142</PlatformToolset>
+    <UseDebugLibraries>true</UseDebugLibraries>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v142</PlatformToolset>
+    <UseDebugLibraries>false</UseDebugLibraries>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v142</PlatformToolset>
+    <UseDebugLibraries>false</UseDebugLibraries>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v142</PlatformToolset>
+    <UseDebugLibraries>false</UseDebugLibraries>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\Samdevelopment\10\10\bin\Debug\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">CreatorToolset.dir\Debug\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">SAM.Pre.CreatorToolset</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">.dll</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\Samdevelopment\10\10\bin\Release\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">CreatorToolset.dir\Release\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">SAM.Pre.CreatorToolset</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Release|x64'">.dll</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\Samdevelopment\10\10\bin\MinSizeRel\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">CreatorToolset.dir\MinSizeRel\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">SAM.Pre.CreatorToolset</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">.dll</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\Samdevelopment\10\10\bin\RelWithDebInfo\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">CreatorToolset.dir\RelWithDebInfo\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">SAM.Pre.CreatorToolset</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">.dll</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</GenerateManifest>
+  </PropertyGroup>
+  <PropertyGroup />
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\Samdevelopment\src\CreatorToolset;D:\Samdevelopment\10\10\src\CreatorToolset;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\Qt-5.12.6-VC14-64\include;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\Qt-5.12.6-VC14-64\include\QtCore;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\Qt-5.12.6-VC14-64\include\QtGui;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\Qt-5.12.6-VC14-64\include\QtWidgets;D:\Program Files\SAM\Python27\include;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\OrientCommon\include;D:\Samdevelopment\SAMSDK\SAMSDK\include;D:\Samdevelopment\SAMSDK\SAMSDK\include\guiProject;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\Qtitan\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "D:/Samdevelopment/src/CreatorToolset/CreatorToolset_autogen/include_Debug"</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <InlineFunctionExpansion>Disabled</InlineFunctionExpansion>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>Disabled</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;_CRT_SECURE_NO_WARNINGS;_CRT_NON_CONFORMING_SWPRINTFS;NEW_GUI_FRAME;NEW_RENDER_FRAME;UNICODE;_UNICODE;QT_NO_DEBUG;CMAKE_INTDIR="Debug";CreatorToolset_EXPORTS</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_DEBUG;_WINDOWS;_CRT_SECURE_NO_WARNINGS;_CRT_NON_CONFORMING_SWPRINTFS;NEW_GUI_FRAME;NEW_RENDER_FRAME;UNICODE;_UNICODE;QT_NO_DEBUG;CMAKE_INTDIR=\"Debug\";CreatorToolset_EXPORTS</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\Samdevelopment\src\CreatorToolset;D:\Samdevelopment\10\10\src\CreatorToolset;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\Qt-5.12.6-VC14-64\include;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\Qt-5.12.6-VC14-64\include\QtCore;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\Qt-5.12.6-VC14-64\include\QtGui;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\Qt-5.12.6-VC14-64\include\QtWidgets;D:\Program Files\SAM\Python27\include;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\OrientCommon\include;D:\Samdevelopment\SAMSDK\SAMSDK\include;D:\Samdevelopment\SAMSDK\SAMSDK\include\guiProject;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\Qtitan\include;D:\Samdevelopment\src\CreatorToolset\CreatorToolset_autogen\include_Debug;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\Samdevelopment\src\CreatorToolset;D:\Samdevelopment\10\10\src\CreatorToolset;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\Qt-5.12.6-VC14-64\include;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\Qt-5.12.6-VC14-64\include\QtCore;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\Qt-5.12.6-VC14-64\include\QtGui;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\Qt-5.12.6-VC14-64\include\QtWidgets;D:\Program Files\SAM\Python27\include;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\OrientCommon\include;D:\Samdevelopment\SAMSDK\SAMSDK\include;D:\Samdevelopment\SAMSDK\SAMSDK\include\guiProject;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\Qtitan\include;D:\Samdevelopment\src\CreatorToolset\CreatorToolset_autogen\include_Debug;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PreLinkEvent>
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message>Auto build dll exports</Message>
+      <Command>setlocal
+cd D:\Samdevelopment\src\CreatorToolset
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+D:\cmake\bin\cmake.exe -E __create_def D:/Samdevelopment/src/CreatorToolset/CreatorToolset.dir/Debug/exports.def D:/Samdevelopment/src/CreatorToolset/CreatorToolset.dir/Debug//objects.txt
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PreLinkEvent>
+    <PreBuildEvent>
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message>Automatic MOC for target CreatorToolset</Message>
+      <Command>setlocal
+cd D:\Samdevelopment\src\CreatorToolset
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+D:\cmake\bin\cmake.exe -E cmake_autogen D:/Samdevelopment/src/CreatorToolset/CMakeFiles/CreatorToolset_autogen.dir/AutogenInfo.json Debug
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PreBuildEvent>
+    <PostBuildEvent>
+      <Message></Message>
+      <Command>setlocal
+D:\cmake\bin\cmake.exe -E copy D:/Samdevelopment/10/10/bin/Debug/SAM.Pre.CreatorToolset.dll "D:/Program Files/SAM/Release/FilePlugin/SAM.Pre.CreatorToolset.dll"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PostBuildEvent>
+    <Link>
+      <AdditionalDependencies>Qt5Core.lib;Qt5Widgets.lib;Qt5Gui.lib;OrientBasicPrimtives.lib;SAMIngQtSAM.lib;SAMGui.lib;SAMModelDatabase.lib;libtcmalloc_minimal.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>D:/Samdevelopment/SAMSDK/SAMSDK/ThridPartys/Qt-5.12.6-VC14-64/lib;D:/Samdevelopment/SAMSDK/SAMSDK/ThridPartys/Qt-5.12.6-VC14-64/lib/$(Configuration);D:/Program Files/SAM/Python27/libs;D:/Program Files/SAM/Python27/libs/$(Configuration);D:/Samdevelopment/SAMSDK/SAMSDK/ThridPartys/OrientCommon/lib;D:/Samdevelopment/SAMSDK/SAMSDK/ThridPartys/OrientCommon/lib/$(Configuration);D:/Samdevelopment/SAMSDK/SAMSDK/libs/Release;D:/Samdevelopment/SAMSDK/SAMSDK/libs/Release/$(Configuration);D:/Samdevelopment/SAMSDK/SAMSDK/ThridPartys/TCMalloc;D:/Samdevelopment/SAMSDK/SAMSDK/ThridPartys/TCMalloc/$(Configuration);D:/Samdevelopment/10/10/lib;D:/Samdevelopment/10/10/lib/$(Configuration);%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <ForceSymbolReferences>__tcmalloc</ForceSymbolReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImportLibrary>D:/Samdevelopment/10/10/lib/Debug/SAM.Pre.CreatorToolset.lib</ImportLibrary>
+      <ModuleDefinitionFile>D:/Samdevelopment/src/CreatorToolset/CreatorToolset.dir/Debug/exports.def</ModuleDefinitionFile>
+      <ProgramDataBaseFile>D:/Samdevelopment/10/10/bin/Debug/SAM.Pre.CreatorToolset.pdb</ProgramDataBaseFile>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\Samdevelopment\src\CreatorToolset;D:\Samdevelopment\10\10\src\CreatorToolset;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\Qt-5.12.6-VC14-64\include;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\Qt-5.12.6-VC14-64\include\QtCore;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\Qt-5.12.6-VC14-64\include\QtGui;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\Qt-5.12.6-VC14-64\include\QtWidgets;D:\Program Files\SAM\Python27\include;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\OrientCommon\include;D:\Samdevelopment\SAMSDK\SAMSDK\include;D:\Samdevelopment\SAMSDK\SAMSDK\include\guiProject;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\Qtitan\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "D:/Samdevelopment/src/CreatorToolset/CreatorToolset_autogen/include_Release"</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_CRT_SECURE_NO_WARNINGS;_CRT_NON_CONFORMING_SWPRINTFS;NEW_GUI_FRAME;NEW_RENDER_FRAME;UNICODE;_UNICODE;QT_NO_DEBUG;CMAKE_INTDIR="Release";CreatorToolset_EXPORTS</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_CRT_SECURE_NO_WARNINGS;_CRT_NON_CONFORMING_SWPRINTFS;NEW_GUI_FRAME;NEW_RENDER_FRAME;UNICODE;_UNICODE;QT_NO_DEBUG;CMAKE_INTDIR=\"Release\";CreatorToolset_EXPORTS</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\Samdevelopment\src\CreatorToolset;D:\Samdevelopment\10\10\src\CreatorToolset;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\Qt-5.12.6-VC14-64\include;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\Qt-5.12.6-VC14-64\include\QtCore;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\Qt-5.12.6-VC14-64\include\QtGui;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\Qt-5.12.6-VC14-64\include\QtWidgets;D:\Program Files\SAM\Python27\include;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\OrientCommon\include;D:\Samdevelopment\SAMSDK\SAMSDK\include;D:\Samdevelopment\SAMSDK\SAMSDK\include\guiProject;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\Qtitan\include;D:\Samdevelopment\src\CreatorToolset\CreatorToolset_autogen\include_Release;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\Samdevelopment\src\CreatorToolset;D:\Samdevelopment\10\10\src\CreatorToolset;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\Qt-5.12.6-VC14-64\include;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\Qt-5.12.6-VC14-64\include\QtCore;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\Qt-5.12.6-VC14-64\include\QtGui;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\Qt-5.12.6-VC14-64\include\QtWidgets;D:\Program Files\SAM\Python27\include;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\OrientCommon\include;D:\Samdevelopment\SAMSDK\SAMSDK\include;D:\Samdevelopment\SAMSDK\SAMSDK\include\guiProject;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\Qtitan\include;D:\Samdevelopment\src\CreatorToolset\CreatorToolset_autogen\include_Release;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PreLinkEvent>
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message>Auto build dll exports</Message>
+      <Command>setlocal
+cd D:\Samdevelopment\src\CreatorToolset
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+D:\cmake\bin\cmake.exe -E __create_def D:/Samdevelopment/src/CreatorToolset/CreatorToolset.dir/Release/exports.def D:/Samdevelopment/src/CreatorToolset/CreatorToolset.dir/Release//objects.txt
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PreLinkEvent>
+    <PreBuildEvent>
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message>Automatic MOC for target CreatorToolset</Message>
+      <Command>setlocal
+cd D:\Samdevelopment\src\CreatorToolset
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+D:\cmake\bin\cmake.exe -E cmake_autogen D:/Samdevelopment/src/CreatorToolset/CMakeFiles/CreatorToolset_autogen.dir/AutogenInfo.json Release
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PreBuildEvent>
+    <PostBuildEvent>
+      <Message></Message>
+      <Command>setlocal
+D:\cmake\bin\cmake.exe -E copy D:/Samdevelopment/10/10/bin/Release/SAM.Pre.CreatorToolset.dll "D:/Program Files/SAM/Release/FilePlugin/SAM.Pre.CreatorToolset.dll"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PostBuildEvent>
+    <Link>
+      <AdditionalDependencies>Qt5Core.lib;Qt5Widgets.lib;Qt5Gui.lib;OrientBasicPrimtives.lib;SAMIngQtSAM.lib;SAMGui.lib;SAMModelDatabase.lib;libtcmalloc_minimal.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>D:/Samdevelopment/SAMSDK/SAMSDK/ThridPartys/Qt-5.12.6-VC14-64/lib;D:/Samdevelopment/SAMSDK/SAMSDK/ThridPartys/Qt-5.12.6-VC14-64/lib/$(Configuration);D:/Program Files/SAM/Python27/libs;D:/Program Files/SAM/Python27/libs/$(Configuration);D:/Samdevelopment/SAMSDK/SAMSDK/ThridPartys/OrientCommon/lib;D:/Samdevelopment/SAMSDK/SAMSDK/ThridPartys/OrientCommon/lib/$(Configuration);D:/Samdevelopment/SAMSDK/SAMSDK/libs/Release;D:/Samdevelopment/SAMSDK/SAMSDK/libs/Release/$(Configuration);D:/Samdevelopment/SAMSDK/SAMSDK/ThridPartys/TCMalloc;D:/Samdevelopment/SAMSDK/SAMSDK/ThridPartys/TCMalloc/$(Configuration);D:/Samdevelopment/10/10/lib;D:/Samdevelopment/10/10/lib/$(Configuration);%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <ForceSymbolReferences>__tcmalloc</ForceSymbolReferences>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImportLibrary>D:/Samdevelopment/10/10/lib/Release/SAM.Pre.CreatorToolset.lib</ImportLibrary>
+      <ModuleDefinitionFile>D:/Samdevelopment/src/CreatorToolset/CreatorToolset.dir/Release/exports.def</ModuleDefinitionFile>
+      <ProgramDataBaseFile>D:/Samdevelopment/10/10/bin/Release/SAM.Pre.CreatorToolset.pdb</ProgramDataBaseFile>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\Samdevelopment\src\CreatorToolset;D:\Samdevelopment\10\10\src\CreatorToolset;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\Qt-5.12.6-VC14-64\include;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\Qt-5.12.6-VC14-64\include\QtCore;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\Qt-5.12.6-VC14-64\include\QtGui;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\Qt-5.12.6-VC14-64\include\QtWidgets;D:\Program Files\SAM\Python27\include;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\OrientCommon\include;D:\Samdevelopment\SAMSDK\SAMSDK\include;D:\Samdevelopment\SAMSDK\SAMSDK\include\guiProject;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\Qtitan\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "D:/Samdevelopment/src/CreatorToolset/CreatorToolset_autogen/include_MinSizeRel"</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MinSpace</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_CRT_SECURE_NO_WARNINGS;_CRT_NON_CONFORMING_SWPRINTFS;NEW_GUI_FRAME;NEW_RENDER_FRAME;UNICODE;_UNICODE;QT_NO_DEBUG;CMAKE_INTDIR="MinSizeRel";CreatorToolset_EXPORTS</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_CRT_SECURE_NO_WARNINGS;_CRT_NON_CONFORMING_SWPRINTFS;NEW_GUI_FRAME;NEW_RENDER_FRAME;UNICODE;_UNICODE;QT_NO_DEBUG;CMAKE_INTDIR=\"MinSizeRel\";CreatorToolset_EXPORTS</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\Samdevelopment\src\CreatorToolset;D:\Samdevelopment\10\10\src\CreatorToolset;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\Qt-5.12.6-VC14-64\include;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\Qt-5.12.6-VC14-64\include\QtCore;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\Qt-5.12.6-VC14-64\include\QtGui;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\Qt-5.12.6-VC14-64\include\QtWidgets;D:\Program Files\SAM\Python27\include;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\OrientCommon\include;D:\Samdevelopment\SAMSDK\SAMSDK\include;D:\Samdevelopment\SAMSDK\SAMSDK\include\guiProject;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\Qtitan\include;D:\Samdevelopment\src\CreatorToolset\CreatorToolset_autogen\include_MinSizeRel;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\Samdevelopment\src\CreatorToolset;D:\Samdevelopment\10\10\src\CreatorToolset;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\Qt-5.12.6-VC14-64\include;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\Qt-5.12.6-VC14-64\include\QtCore;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\Qt-5.12.6-VC14-64\include\QtGui;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\Qt-5.12.6-VC14-64\include\QtWidgets;D:\Program Files\SAM\Python27\include;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\OrientCommon\include;D:\Samdevelopment\SAMSDK\SAMSDK\include;D:\Samdevelopment\SAMSDK\SAMSDK\include\guiProject;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\Qtitan\include;D:\Samdevelopment\src\CreatorToolset\CreatorToolset_autogen\include_MinSizeRel;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PreLinkEvent>
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message>Auto build dll exports</Message>
+      <Command>setlocal
+cd D:\Samdevelopment\src\CreatorToolset
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+D:\cmake\bin\cmake.exe -E __create_def D:/Samdevelopment/src/CreatorToolset/CreatorToolset.dir/MinSizeRel/exports.def D:/Samdevelopment/src/CreatorToolset/CreatorToolset.dir/MinSizeRel//objects.txt
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PreLinkEvent>
+    <PreBuildEvent>
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message>Automatic MOC for target CreatorToolset</Message>
+      <Command>setlocal
+cd D:\Samdevelopment\src\CreatorToolset
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+D:\cmake\bin\cmake.exe -E cmake_autogen D:/Samdevelopment/src/CreatorToolset/CMakeFiles/CreatorToolset_autogen.dir/AutogenInfo.json MinSizeRel
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PreBuildEvent>
+    <PostBuildEvent>
+      <Message></Message>
+      <Command>setlocal
+D:\cmake\bin\cmake.exe -E copy D:/Samdevelopment/10/10/bin/MinSizeRel/SAM.Pre.CreatorToolset.dll "D:/Program Files/SAM/Release/FilePlugin/SAM.Pre.CreatorToolset.dll"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PostBuildEvent>
+    <Link>
+      <AdditionalDependencies>Qt5Core.lib;Qt5Widgets.lib;Qt5Gui.lib;OrientBasicPrimtives.lib;SAMIngQtSAM.lib;SAMGui.lib;SAMModelDatabase.lib;libtcmalloc_minimal.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>D:/Samdevelopment/SAMSDK/SAMSDK/ThridPartys/Qt-5.12.6-VC14-64/lib;D:/Samdevelopment/SAMSDK/SAMSDK/ThridPartys/Qt-5.12.6-VC14-64/lib/$(Configuration);D:/Program Files/SAM/Python27/libs;D:/Program Files/SAM/Python27/libs/$(Configuration);D:/Samdevelopment/SAMSDK/SAMSDK/ThridPartys/OrientCommon/lib;D:/Samdevelopment/SAMSDK/SAMSDK/ThridPartys/OrientCommon/lib/$(Configuration);D:/Samdevelopment/SAMSDK/SAMSDK/libs/Release;D:/Samdevelopment/SAMSDK/SAMSDK/libs/Release/$(Configuration);D:/Samdevelopment/SAMSDK/SAMSDK/ThridPartys/TCMalloc;D:/Samdevelopment/SAMSDK/SAMSDK/ThridPartys/TCMalloc/$(Configuration);D:/Samdevelopment/10/10/lib;D:/Samdevelopment/10/10/lib/$(Configuration);%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <ForceSymbolReferences>__tcmalloc</ForceSymbolReferences>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImportLibrary>D:/Samdevelopment/10/10/lib/MinSizeRel/SAM.Pre.CreatorToolset.lib</ImportLibrary>
+      <ModuleDefinitionFile>D:/Samdevelopment/src/CreatorToolset/CreatorToolset.dir/MinSizeRel/exports.def</ModuleDefinitionFile>
+      <ProgramDataBaseFile>D:/Samdevelopment/10/10/bin/MinSizeRel/SAM.Pre.CreatorToolset.pdb</ProgramDataBaseFile>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\Samdevelopment\src\CreatorToolset;D:\Samdevelopment\10\10\src\CreatorToolset;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\Qt-5.12.6-VC14-64\include;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\Qt-5.12.6-VC14-64\include\QtCore;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\Qt-5.12.6-VC14-64\include\QtGui;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\Qt-5.12.6-VC14-64\include\QtWidgets;D:\Program Files\SAM\Python27\include;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\OrientCommon\include;D:\Samdevelopment\SAMSDK\SAMSDK\include;D:\Samdevelopment\SAMSDK\SAMSDK\include\guiProject;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\Qtitan\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "D:/Samdevelopment/src/CreatorToolset/CreatorToolset_autogen/include_RelWithDebInfo"</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_CRT_SECURE_NO_WARNINGS;_CRT_NON_CONFORMING_SWPRINTFS;NEW_GUI_FRAME;NEW_RENDER_FRAME;UNICODE;_UNICODE;QT_NO_DEBUG;CMAKE_INTDIR="RelWithDebInfo";CreatorToolset_EXPORTS</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_CRT_SECURE_NO_WARNINGS;_CRT_NON_CONFORMING_SWPRINTFS;NEW_GUI_FRAME;NEW_RENDER_FRAME;UNICODE;_UNICODE;QT_NO_DEBUG;CMAKE_INTDIR=\"RelWithDebInfo\";CreatorToolset_EXPORTS</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\Samdevelopment\src\CreatorToolset;D:\Samdevelopment\10\10\src\CreatorToolset;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\Qt-5.12.6-VC14-64\include;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\Qt-5.12.6-VC14-64\include\QtCore;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\Qt-5.12.6-VC14-64\include\QtGui;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\Qt-5.12.6-VC14-64\include\QtWidgets;D:\Program Files\SAM\Python27\include;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\OrientCommon\include;D:\Samdevelopment\SAMSDK\SAMSDK\include;D:\Samdevelopment\SAMSDK\SAMSDK\include\guiProject;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\Qtitan\include;D:\Samdevelopment\src\CreatorToolset\CreatorToolset_autogen\include_RelWithDebInfo;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\Samdevelopment\src\CreatorToolset;D:\Samdevelopment\10\10\src\CreatorToolset;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\Qt-5.12.6-VC14-64\include;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\Qt-5.12.6-VC14-64\include\QtCore;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\Qt-5.12.6-VC14-64\include\QtGui;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\Qt-5.12.6-VC14-64\include\QtWidgets;D:\Program Files\SAM\Python27\include;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\OrientCommon\include;D:\Samdevelopment\SAMSDK\SAMSDK\include;D:\Samdevelopment\SAMSDK\SAMSDK\include\guiProject;D:\Samdevelopment\SAMSDK\SAMSDK\ThridPartys\Qtitan\include;D:\Samdevelopment\src\CreatorToolset\CreatorToolset_autogen\include_RelWithDebInfo;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PreLinkEvent>
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message>Auto build dll exports</Message>
+      <Command>setlocal
+cd D:\Samdevelopment\src\CreatorToolset
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+D:\cmake\bin\cmake.exe -E __create_def D:/Samdevelopment/src/CreatorToolset/CreatorToolset.dir/RelWithDebInfo/exports.def D:/Samdevelopment/src/CreatorToolset/CreatorToolset.dir/RelWithDebInfo//objects.txt
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PreLinkEvent>
+    <PreBuildEvent>
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message>Automatic MOC for target CreatorToolset</Message>
+      <Command>setlocal
+cd D:\Samdevelopment\src\CreatorToolset
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+D:\cmake\bin\cmake.exe -E cmake_autogen D:/Samdevelopment/src/CreatorToolset/CMakeFiles/CreatorToolset_autogen.dir/AutogenInfo.json RelWithDebInfo
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PreBuildEvent>
+    <PostBuildEvent>
+      <Message></Message>
+      <Command>setlocal
+D:\cmake\bin\cmake.exe -E copy D:/Samdevelopment/10/10/bin/RelWithDebInfo/SAM.Pre.CreatorToolset.dll "D:/Program Files/SAM/Release/FilePlugin/SAM.Pre.CreatorToolset.dll"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PostBuildEvent>
+    <Link>
+      <AdditionalDependencies>Qt5Core.lib;Qt5Widgets.lib;Qt5Gui.lib;OrientBasicPrimtives.lib;SAMIngQtSAM.lib;SAMGui.lib;SAMModelDatabase.lib;libtcmalloc_minimal.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>D:/Samdevelopment/SAMSDK/SAMSDK/ThridPartys/Qt-5.12.6-VC14-64/lib;D:/Samdevelopment/SAMSDK/SAMSDK/ThridPartys/Qt-5.12.6-VC14-64/lib/$(Configuration);D:/Program Files/SAM/Python27/libs;D:/Program Files/SAM/Python27/libs/$(Configuration);D:/Samdevelopment/SAMSDK/SAMSDK/ThridPartys/OrientCommon/lib;D:/Samdevelopment/SAMSDK/SAMSDK/ThridPartys/OrientCommon/lib/$(Configuration);D:/Samdevelopment/SAMSDK/SAMSDK/libs/Release;D:/Samdevelopment/SAMSDK/SAMSDK/libs/Release/$(Configuration);D:/Samdevelopment/SAMSDK/SAMSDK/ThridPartys/TCMalloc;D:/Samdevelopment/SAMSDK/SAMSDK/ThridPartys/TCMalloc/$(Configuration);D:/Samdevelopment/10/10/lib;D:/Samdevelopment/10/10/lib/$(Configuration);%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <ForceSymbolReferences>__tcmalloc</ForceSymbolReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImportLibrary>D:/Samdevelopment/10/10/lib/RelWithDebInfo/SAM.Pre.CreatorToolset.lib</ImportLibrary>
+      <ModuleDefinitionFile>D:/Samdevelopment/src/CreatorToolset/CreatorToolset.dir/RelWithDebInfo/exports.def</ModuleDefinitionFile>
+      <ProgramDataBaseFile>D:/Samdevelopment/10/10/bin/RelWithDebInfo/SAM.Pre.CreatorToolset.pdb</ProgramDataBaseFile>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\Samdevelopment\10\10\src\CreatorToolset\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule D:/Samdevelopment/10/10/src/CreatorToolset/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+D:\cmake\bin\cmake.exe -SD:/Samdevelopment/10/10 -BD:/Samdevelopment --check-stamp-file D:/Samdevelopment/src/CreatorToolset/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\Samdevelopment\src\CreatorToolset\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule D:/Samdevelopment/10/10/src/CreatorToolset/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+D:\cmake\bin\cmake.exe -SD:/Samdevelopment/10/10 -BD:/Samdevelopment --check-stamp-file D:/Samdevelopment/src/CreatorToolset/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\Samdevelopment\src\CreatorToolset\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule D:/Samdevelopment/10/10/src/CreatorToolset/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+D:\cmake\bin\cmake.exe -SD:/Samdevelopment/10/10 -BD:/Samdevelopment --check-stamp-file D:/Samdevelopment/src/CreatorToolset/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\Samdevelopment\src\CreatorToolset\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule D:/Samdevelopment/10/10/src/CreatorToolset/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+D:\cmake\bin\cmake.exe -SD:/Samdevelopment/10/10 -BD:/Samdevelopment --check-stamp-file D:/Samdevelopment/src/CreatorToolset/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\Samdevelopment\src\CreatorToolset\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="D:\Samdevelopment\src\CreatorToolset\CreatorToolset_autogen\mocs_compilation_Debug.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="D:\Samdevelopment\10\10\src\CreatorToolset\CreatorForm.cpp" />
+    <ClInclude Include="D:\Samdevelopment\10\10\src\CreatorToolset\CreatorForm.h" />
+    <ClCompile Include="D:\Samdevelopment\10\10\src\CreatorToolset\CreatorToolsetGui.cpp" />
+    <ClInclude Include="D:\Samdevelopment\10\10\src\CreatorToolset\CreatorToolsetGui.h" />
+    <ClCompile Include="D:\Samdevelopment\10\10\src\CreatorToolset\CreatorToolsetPlugin.cpp" />
+    <ClInclude Include="D:\Samdevelopment\10\10\src\CreatorToolset\CreatorToolsetPlugin.h" />
+    <ClCompile Include="D:\Samdevelopment\src\CreatorToolset\CreatorToolset_autogen\mocs_compilation_Release.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="D:\Samdevelopment\src\CreatorToolset\CreatorToolset_autogen\mocs_compilation_MinSizeRel.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="D:\Samdevelopment\src\CreatorToolset\CreatorToolset_autogen\mocs_compilation_RelWithDebInfo.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="D:\Samdevelopment\ZERO_CHECK.vcxproj">
+      <Project>{EEB64DC5-53FE-3880-8122-4B3BF2885BBD}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

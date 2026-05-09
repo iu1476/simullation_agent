@@ -1,0 +1,29 @@
+#ifndef odiKPartAttributeListShortcut_h
+#define odiKPartAttributeListShortcut_h
+
+// Begin local includes
+#include <ddrShortcut.h>
+#include <ptoCPartAttributeListShortcut.h>
+
+// Forward declarations
+class ptoCPartAttributeList;
+class odiKAssembly;
+class odiKPart;
+class odiKBaseInstance;
+
+ddrMEMBER_SHORTCUT_DECL(odiKPart, ptoCPartAttributeList, odiKSectionAssignmentListInPartShortcut);
+ddrMEMBER_SHORTCUT_DECL_ADD(odiKPart, ptoCPartAttributeList, 2, odiKMaterialOrientationListInPartShortcut);
+ddrMEMBER_SHORTCUT_DECL_ADD(odiKPart, ptoCPartAttributeList, 3, odiKBeamOrientationListInPartShortcut);
+ddrMEMBER_SHORTCUT_DECL_ADD(odiKPart, ptoCPartAttributeList, 4, odiKRebarOrientationListInPartShortcut);
+ddrMEMBER_SHORTCUT_DECL_ADD(odiKPart, ptoCPartAttributeList, 5, odiKConnectorOrientationListInPartShortcut);
+
+ddrMEMBER_SHORTCUT_DECL(odiKAssembly, ptoCPartAttributeList, odiKSectionAssignmentListInAssemblyShortcut);
+ddrMEMBER_SHORTCUT_DECL_ADD(odiKAssembly, ptoCPartAttributeList, 2, odiKConnectorOrientationListInAssemblyShortcut);
+
+ddrMEMBER_SHORTCUT_DECL(odiKBaseInstance, ptoCPartAttributeList, odiKSectionAssignmentListInPartInstanceShortcut);
+ddrMEMBER_SHORTCUT_DECL_ADD(odiKBaseInstance, ptoCPartAttributeList, 2, odiKMaterialOrientationListInPartInstanceShortcut);
+ddrMEMBER_SHORTCUT_DECL_ADD(odiKBaseInstance, ptoCPartAttributeList, 3, odiKBeamOrientationListInPartInstanceShortcut);
+ddrMEMBER_SHORTCUT_DECL_ADD(odiKBaseInstance, ptoCPartAttributeList, 4, odiKRebarOrientationListInPartInstanceShortcut);
+ddrMEMBER_SHORTCUT_DECL_ADD(odiKBaseInstance, ptoCPartAttributeList, 5, odiKConnectorOrientationListInPartInstanceShortcut);
+
+#endif

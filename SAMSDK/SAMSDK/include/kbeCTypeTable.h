@@ -1,0 +1,86 @@
+/*   -*- mode: c++ -*-   */
+#ifndef kbeCTypeTable_h
+#define kbeCTypeTable_h
+
+// Begin local includes
+
+#include <typTypeTables.h>
+#include <typArchitecture.h>
+#include <kbeCFacilityTag.h>
+
+
+extern typArchCompEntry kbeCArchEntry();
+
+#define TYP_TIX_kbeCElasticity                 ((TYP_FAC_kbeC << 16) | 0x01)
+#define TYP_TIX_kbeCDamping                    ((TYP_FAC_kbeC << 16) | 0x02)
+#define TYP_TIX_kbeCStops                      ((TYP_FAC_kbeC << 16) | 0x03)
+#define TYP_TIX_kbeCLock                       ((TYP_FAC_kbeC << 16) | 0x04)
+#define TYP_TIX_kbeCFailure        	        ((TYP_FAC_kbeC << 16) | 0x05)
+#define TYP_TIX_kbeCFriction        	        ((TYP_FAC_kbeC << 16) | 0x06)
+#define TYP_TIX_kbeCBehaviorOptionContainer    ((TYP_FAC_kbeC << 16) | 0x07)
+#define TYP_TIX_kbeCConnectorBehaviorOption    ((TYP_FAC_kbeC << 16) | 0x08)
+#define TYP_TIX_kbeCTabular                    ((TYP_FAC_kbeC << 16) | 0x09)
+#define TYP_TIX_kbeCMotionDiscontinuity        ((TYP_FAC_kbeC << 16) | 0x0a)
+#define TYP_TIX_kbeCContactForce               ((TYP_FAC_kbeC << 16) | 0x0b)
+#define TYP_TIX_kbeCContactForceList           ((TYP_FAC_kbeC << 16) | 0x0c)
+#define TYP_TIX_kbeCTangentialBehavior        	((TYP_FAC_kbeC << 16) | 0x0d)
+#define TYP_TIX_kbeCPlasticity                 ((TYP_FAC_kbeC << 16) | 0x0e)
+#define TYP_TIX_kbeCDamage                     ((TYP_FAC_kbeC << 16) | 0x0f)
+#define TYP_TIX_kbeCConnectorBehaviorOptionIMPLSC ((TYP_FAC_kbeC << 16) | 0x10)
+#define TYP_TIX_kbeCBehaviorOptionInBehaviorOptionContainerShortcut ((TYP_FAC_kbeC << 16) | 0x11)
+#define TYP_TIX_kbeCBehaviorOptionShortcut     ((TYP_FAC_kbeC << 16) | 0x12)
+#define TYP_TIX_kbeCBehaviorOptionContainerShortcut ((TYP_FAC_kbeC << 16) | 0x13)
+#define TYP_TIX_kbeCBehaviorOptionContainerIMPLSC   ((TYP_FAC_kbeC << 16) | 0x14)
+#define TYP_TIX_kbeCPotentialContainer         ((TYP_FAC_kbeC << 16) | 0x15)
+#define TYP_TIX_kbeCPotential                  ((TYP_FAC_kbeC << 16) | 0x16)
+// typ_tix values from code_generated kbe facility
+#define TYP_TIX_kbeCConnectorElasticity        ((TYP_FAC_kbeC << 16) | 0x17)
+#define TYP_TIX_kbeCConnectorDamping           ((TYP_FAC_kbeC << 16) | 0x18)
+#define TYP_TIX_kbeCConnectorStop              ((TYP_FAC_kbeC << 16) | 0x19)
+#define TYP_TIX_kbeCConnectorLock              ((TYP_FAC_kbeC << 16) | 0x1a)
+#define TYP_TIX_kbeCConnectorFailure           ((TYP_FAC_kbeC << 16) | 0x1b)
+#define TYP_TIX_kbeCConnectorFriction          ((TYP_FAC_kbeC << 16) | 0x1c)
+#define TYP_TIX_kbeCConnectorPlasticity        ((TYP_FAC_kbeC << 16) | 0x1d)
+#define TYP_TIX_kbeCConnectorDamage            ((TYP_FAC_kbeC << 16) | 0x1e)
+#define TYP_TIX_kbeCConnectorPotential         ((TYP_FAC_kbeC << 16) | 0x1f)
+#define TYP_TIX_kbeCConnectorPotentialShortcut ((TYP_FAC_kbeC << 16) | 0x20)
+#define TYP_TIX_kbeCConnectorPotentialList     ((TYP_FAC_kbeC << 16) | 0x21)
+#define TYP_TIX_kbeCConnectorPotentialListShortcut ((TYP_FAC_kbeC << 16) | 0x22)
+#define TYP_TIX_kbeCConnectorPotentialInConnectorPotentialListShortcut ((TYP_FAC_kbeC << 16) | 0x23)
+#define TYP_TIX_kbeCConnectorPotentialIMPLSC ((TYP_FAC_kbeC << 16) | 0x24)
+#define TYP_TIX_kbeCConnectorPotentialListIMPLSC ((TYP_FAC_kbeC << 16) | 0x25)
+#define TYP_TIX_kbeCInitiationPotentialsListInConnectorBehaviorOptionShortcut ((TYP_FAC_kbeC << 16) | 0x26)
+#define TYP_TIX_kbeCEvolutionPotentialsListInConnectorBehaviorOptionShortcut ((TYP_FAC_kbeC << 16) | 0x27)
+#define TYP_TIX_kbeCConnectorPotentialsListInConnectorBehaviorOptionShortcut ((TYP_FAC_kbeC << 16) | 0x28)
+#define TYP_TIX_kbeCConnectorPotentialsListInConnectorFrictionShortcut ((TYP_FAC_kbeC << 16) | 0x29)
+#define TYP_TIX_kbeCTangentialBehaviorShortcut ((TYP_FAC_kbeC << 16) | 0x2a)
+#define TYP_TIX_kbeCTangentialBehaviorIMPLSC ((TYP_FAC_kbeC << 16) | 0x2b)
+#define TYP_TIX_kbeCTangentialBehaviorInConnectorBehaviorOptionShortcut ((TYP_FAC_kbeC << 16) | 0x2c)
+#define TYP_TIX_kbeCCDCTerm ((TYP_FAC_kbeC << 16) | 0x2d)
+#define TYP_TIX_kbeCDerivedComponent ((TYP_FAC_kbeC << 16) | 0x2e)
+#define TYP_TIX_kbeCDerivedComponentShortcut ((TYP_FAC_kbeC << 16) | 0x2f)
+#define TYP_TIX_kbeCDerivedComponentIMPLSC ((TYP_FAC_kbeC << 16) | 0x30)
+#define TYP_TIX_kbeCDerivedComponentInConnectorPotentialShortcut ((TYP_FAC_kbeC << 16) | 0x31)
+#define TYP_TIX_kbeCDerivedComponentInConnectorBehaviorOptionShortcut ((TYP_FAC_kbeC << 16) | 0x32)
+#define TYP_TIX_kbeCCDCTermIMPLSC ((TYP_FAC_kbeC << 16) | 0x33)
+#define TYP_TIX_kbeCCDCTermInCDCTermListShortcut ((TYP_FAC_kbeC << 16) | 0x34)
+#define TYP_TIX_kbeCCDCTermShortcut ((TYP_FAC_kbeC << 16) | 0x35)
+#define TYP_TIX_kbeCCDCTermListShortcut ((TYP_FAC_kbeC << 16) | 0x36)
+#define TYP_TIX_kbeCCDCTermListIMPLSC ((TYP_FAC_kbeC << 16) | 0x37)
+#define TYP_TIX_kbeCCdcTermsListInDerivedComponentShortcut ((TYP_FAC_kbeC << 16) | 0x38)
+#define TYP_TIX_kbeCConnectorBehaviorOptionList ((TYP_FAC_kbeC << 16) | 0x39)
+#define TYP_TIX_kbeCConnectorBehaviorOptionListShortcut ((TYP_FAC_kbeC << 16) | 0x3a)
+#define TYP_TIX_kbeCConnectorBehaviorOptionListIMPLSC ((TYP_FAC_kbeC << 16) | 0x3b)
+#define TYP_TIX_kbeCConnectorBehaviorOptionInConnectorBehaviorListShortcut ((TYP_FAC_kbeC << 16) | 0x3c)
+#define TYP_TIX_kbeCConnectorBehaviorOptionShortcut     ((TYP_FAC_kbeC << 16) | 0x3d)
+#define TYP_TIX_kbeCConnectorOptions ((TYP_FAC_kbeC << 16) | 0x3e)
+#define TYP_TIX_kbeCConnectorOptionsShortcut ((TYP_FAC_kbeC << 16) | 0x3f)
+#define TYP_TIX_kbeCConnectorOptionsIMPLSC ((TYP_FAC_kbeC << 16) | 0x40)
+#define TYP_TIX_kbeCConnectorOptionsInConnectorBehaviorOptionShortcut ((TYP_FAC_kbeC << 16) | 0x41)
+#define TYP_TIX_kbeCInitiationOptionsInConnectorBehaviorOptionShortcut ((TYP_FAC_kbeC << 16) | 0x42)
+#define TYP_TIX_kbeCEvolutionOptionsInConnectorBehaviorOptionShortcut ((TYP_FAC_kbeC << 16) | 0x43)
+#define TYP_TIX_kbeCIsotropicOptionsInConnectorBehaviorOptionShortcut ((TYP_FAC_kbeC << 16) | 0x44)
+#define TYP_TIX_kbeCKinematicOptionsInConnectorBehaviorOptionShortcut ((TYP_FAC_kbeC << 16) | 0x45)
+#define TYP_TIX_kbeCConnectorOptionsInCDCTermShortcut ((TYP_FAC_kbeC << 16) | 0x46)
+
+#endif

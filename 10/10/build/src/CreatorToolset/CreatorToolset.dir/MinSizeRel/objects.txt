@@ -1,0 +1,4 @@
+D:/Samdevelopment/10/10/build/src/CreatorToolset/CreatorToolset.dir/MinSizeRel/mocs_compilation_MinSizeRel.obj
+D:/Samdevelopment/10/10/build/src/CreatorToolset/CreatorToolset.dir/MinSizeRel/CreatorForm.obj
+D:/Samdevelopment/10/10/build/src/CreatorToolset/CreatorToolset.dir/MinSizeRel/CreatorToolsetGui.obj
+D:/Samdevelopment/10/10/build/src/CreatorToolset/CreatorToolset.dir/MinSizeRel/CreatorToolsetPlugin.obj
